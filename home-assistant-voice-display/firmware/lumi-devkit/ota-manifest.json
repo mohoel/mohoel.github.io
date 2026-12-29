@@ -1,0 +1,14 @@
+{
+  "name": "Lumi DevKit",
+  "version": "0.7.0",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "ota": {
+        "path": "firmware.ota.bin",
+        "md5": "e9d0083778b0ec3f2e53e2a9c3cb7b16",
+        "release_url": "https://github.com/mohoel/home-assistant-voice-display/releases/tag/v0.7.0"
+      }
+    }
+  ]
+}
